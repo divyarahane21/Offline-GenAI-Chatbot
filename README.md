@@ -41,4 +41,5 @@ The chatbot works locally on CPU and can answer questions in simple English.
 ## Author
 **Divya Rahane**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/divyarahane21
+
